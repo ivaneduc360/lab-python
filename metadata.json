@@ -1,0 +1,6 @@
+{
+  "name": "Python Interativo",
+  "description": "Um aplicativo interativo para iniciantes aprenderem Python com lições curtas e exercícios práticos de programação.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
